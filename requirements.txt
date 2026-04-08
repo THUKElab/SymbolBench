@@ -1,0 +1,18 @@
+# ── Core API & HTTP ─────────────────────────────────────────
+openai>=1.30.0          # OpenAI Python client (v1 interface)
+requests>=2.28.0        # Direct HTTP calls for proxy APIs
+
+# ── Data Processing ──────────────────────────────────────────
+tqdm>=4.66.0            # Progress bars
+openpyxl>=3.1.0         # Read .xlsx emoji data files (chengyu.xlsx, idiom.xlsx, etc.)
+
+# ── Open-Source Model Inference (vLLM) ───────────────────────
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.40.0    # HuggingFace tokenizer & model loading
+vllm>=0.4.0             # Efficient LLM/VLM serving engine
+accelerate>=0.29.0      # HuggingFace accelerate (used by vLLM)
+
+# ── Evaluation Utilities ─────────────────────────────────────
+evaluate>=0.4.0       # (optional) HuggingFace evaluate – currently commented out in code
+nltk>=3.8             # (optional) if tokenization utilities are needed
