@@ -23,8 +23,8 @@ A comprehensive multimodal benchmark designed to evaluate the capability of Mult
 Symbolbench/
 ├── evaluation/
 │   ├── language/                   # Language domain evaluation
-│   │   ├── infer.py                # Inference via OpenAI-compatible API (was LM_test.py)
-│   │   ├── evaluate_llm.py         # LLM-as-Judge scoring (was LM_evaluate.py)
+│   │   ├── infer.py                # Inference via OpenAI-compatible API
+│   │   ├── evaluate_llm.py         # LLM-as-Judge scoring 
 │   │   ├── evaluate_metric.py      # Rule-based metric evaluation (F1 / EM / Edit Distance)
 │   │   ├── infer.sh                # Example inference shell script
 │   │   ├── extract_answer.py       # Example extract answer from response script
@@ -38,7 +38,7 @@ Symbolbench/
 │   │   └── eval.sh                 # Example vLLM inference shell script
 │   │
 │   └── emoji/
-│       └── infer_gpt.py            # GPT-4o few-shot inference for emoji→idiom task (was GPT_idiom.py)
+│       └── GPT_idiom.py            # GPT-4o few-shot inference for emoji→idiom task
 │
 ├── data/                           # Data in Huggingface
 │
