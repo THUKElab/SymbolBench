@@ -135,8 +135,8 @@ The evaluation consists of two sequential stages:
 
 ```bash
 # Clone the repository
-git clone <repo_url>
-cd DISCO
+git clone https://github.com/THUKElab/SymbolBench.git
+cd SymbolBench
 
 # Create and activate conda environment (recommended)
 conda env create -f environment.yml
@@ -166,7 +166,7 @@ python infer.py \
   --input_json  DATAPATH \
   --images_dir  IMAGEPATH \
   --output_jsonl results/predictions.jsonl \
-  --model gpt-4o \
+  --model gpt-5-mini \
   --temperature 0.7
 ```
 
@@ -205,9 +205,9 @@ cd scripts/STEM
 python infer_API.py \
   --input_json  DATAPATH \
   --images_dir  IMAGEPATH \
-  --output_jsonl results/gpt-4o/predictions.jsonl \
+  --output_jsonl results/gpt-5-mini/predictions.jsonl \
   --language zh \
-  --model gpt-4o
+  --model gpt-5-mini
 ```
 
 #### Culture (Emoji) Domain
@@ -227,7 +227,7 @@ python infer.py \
   --images_dir  IMAGEPATH \
   --xlsx         chengyu.xlsx \
   --output_jsonl results/Chinese_idiom_4/predictions.jsonl \
-  --model        gpt-4o \
+  --model        gpt-5-mini \
   --shot         1
 ```
 
@@ -251,7 +251,7 @@ python evaluate_llm.py \
   --input   results/predictions.jsonl \
   --score   results/score.jsonl \
   --metrics results/metrics.json \
-  --model   gpt-4.1-mini
+  --model   gpt-5-mini
 ```
 
 Or use the shell script:
@@ -279,7 +279,7 @@ python LLM_evaluate.py \
   --input  results/predictions.jsonl \
   --output results/llm_judge.jsonl \
   --result results/results.json \
-  --model  gpt-4o
+  --model  gpt-5-mini
 ```
 
 #### Culture – Evaluation
